@@ -22,3 +22,28 @@ Using my example from before, my line would become:
 >touchBar.defaultItemIdentifiers = [.laugh, .chuckle]
 
 ## Step 3 - Assigning Actions and Sounds
+Scroll down until you see this:
+
+![](http://i.imgur.com/4Cty94c.png)
+
+Essentially, you want to change the area that starts with "case" and ends with "touchBarItem" and duplicate it to make your buttons.
+
+Using my example from before, I would edit the two that are there so that they say:
+
+>case NSTouchBarItemIdentifier.laugh:
+
+>let button = NSButton(title: "laugh", target: self, action: #selector(handleSound))
+
+>touchBarItem.view = button
+
+>return touchBarItem
+
+and
+
+>case NSTouchBarItemIdentifier.chuckle:
+
+>let button = NSButton(title: "chuckle", target: self, action: #selector(handleSound))
+
+>touchBarItem.view = button
+
+>return touchBarItem
